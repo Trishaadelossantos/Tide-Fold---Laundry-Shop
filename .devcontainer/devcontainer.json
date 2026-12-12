@@ -1,0 +1,6 @@
+{
+  "name": "Tide & Fold — COBOL + Node Laundry App",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y gnucobol",
+  "forwardPorts": [3000]
+}

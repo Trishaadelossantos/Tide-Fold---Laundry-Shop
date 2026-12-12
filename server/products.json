@@ -1,0 +1,44 @@
+[
+  {
+    "id": "WDF",
+    "name": "Wash, Dry & Fold",
+    "desc": "Everyday garments carefully sorted, washed, dried, and neatly folded",
+    "ratePerKg": 50.00,
+    "turnaround": "24 Hours"
+  },
+  {
+    "id": "WSH",
+    "name": "Wash Only",
+    "desc": "Clean machine wash and spin drying for practical, everyday loads",
+    "ratePerKg": 45.00,
+    "turnaround": "4 Hours"
+  },
+  {
+    "id": "DRY",
+    "name": "Dry Only",
+    "desc": "Fast tumble drying with balanced care for everyday fabrics",
+    "ratePerKg": 45.00,
+    "turnaround": "2 Hours"
+  },
+  {
+    "id": "CMT",
+    "name": "Comforter & Beddings",
+    "desc": "Deep clean for thick blankets, comforters & bedsheets",
+    "ratePerKg": 65.00,
+    "turnaround": "24-48 Hours"
+  },
+  {
+    "id": "DRYCLN",
+    "name": "Delicate & Barong Care",
+    "desc": "Gentle garment care for formal wear & delicate fabrics",
+    "ratePerKg": 95.00,
+    "turnaround": "48 Hours"
+  },
+  {
+    "id": "PRESS",
+    "name": "Steam Press & Fold",
+    "desc": "Neat steam ironing for uniforms, shirts & workwear",
+    "ratePerKg": 50.00,
+    "turnaround": "12 Hours"
+  }
+]

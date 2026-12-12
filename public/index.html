@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tide & Fold — Fresh waves, crisp folds.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo">
+        <span class="brand-mark">🌊</span>
+        <span>
+          <strong>Tide & Fold</strong>
+          <small>Fresh waves, crisp folds.</small>
+        </span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book Now</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#booking" class="nav-cta">Book Laundry</a>
+    </div>
+  </header>
+
+  <section class="hero-banner" id="home">
+    <div class="hero-grid">
+      <div class="hero-copy anim-fade-up">
+        <span class="hero-pill">Tide & Fold — Fresh waves, crisp folds.</span>
+        <h1>
+          <span class="outline-word">AFFORDABLE</span><br />
+          <span class="solid-word">LAUNDRY CARE</span><br />
+          <span class="outline-word">MADE FOR YOU</span>
+        </h1>
+        <p class="hero-desc">
+          Quality laundry care with practical rates, reliable turnaround times,
+          and convenient service options across Lipa City.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#booking" class="btn-amber">Book Laundry Now</a>
+          <a href="#services" class="btn-sky">View Peso Rates</a>
+        </div>
+
+        <div class="hero-highlights">
+          <div class="mini-badge">
+            <span>📞</span>
+            <div>
+              <strong>123-456-7890</strong>
+              <small>Trisha De Los Santos • Owner</small>
+            </div>
+          </div>
+          <div class="mini-badge">
+            <span>📍</span>
+            <div>
+              <strong>Lipa City, Batangas</strong>
+              <small>Bldg 123, Ground Floor</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-floating-cards anim-fade-up delay-1">
+        <div class="float-pill pill-1">
+          <div class="pill-icon amber-bg">₱</div>
+          <div>
+            <strong>Transparent Peso Rates</strong>
+            <span>Starts at ₱45/kg • 8kg+ gets 5% off</span>
+          </div>
+        </div>
+
+        <div class="float-pill pill-2">
+          <div class="pill-icon sky-bg">⚙️</div>
+          <div>
+            <strong>Accurate Live Billing</strong>
+            <span>Clear, itemized charges and totals</span>
+          </div>
+        </div>
+
+        <div class="float-pill pill-3">
+          <div class="pill-icon mint-bg">✨</div>
+          <div>
+            <strong>Fresh Waves, Crisp Folds</strong>
+            <span>Careful sorting, washing & folding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Services</span>
+        <h2>Professional Laundry Rates (₱ / kg)</h2>
+        <p>Choose a service that fits your laundry needs. Loads of 8 kg and up receive an automatic 5% bulk discount.</p>
+      </div>
+
+      <div class="services-grid" id="serviceCards"></div>
+    </div>
+  </section>
+
+  <section class="booking-section" id="booking">
+    <div class="container booking-layout">
+      <div class="booking-panel reveal">
+        <div class="panel-head">
+          <span class="section-tag">Online Booking</span>
+          <h2>Book Your Laundry Schedule</h2>
+          <p>Complete the details below to review your schedule and itemized booking total.</p>
+        </div>
+
+        <form id="bookingForm">
+          <div class="two-col">
+            <div class="field">
+              <label for="customerName">Customer Name *</label>
+              <input type="text" id="customerName" placeholder="e.g. Marco Reyes" required />
+            </div>
+            <div class="field">
+              <label for="contactNumber">Mobile Number *</label>
+              <input type="text" id="contactNumber" placeholder="09XX-XXX-XXXX" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label>How would you like to use our service? *</label>
+            <div class="service-method-grid" id="serviceMethodGrid">
+              <label class="service-method">
+                <input type="radio" name="serviceMethod" value="pickup" />
+                <span>
+                  <strong>Schedule Pickup</strong>
+                  <small>We collect your laundry</small>
+                </span>
+              </label>
+              <label class="service-method">
+                <input type="radio" name="serviceMethod" value="dropoff" checked />
+                <span>
+                  <strong>Drop Off</strong>
+                  <small>Bring laundry to our shop</small>
+                </span>
+              </label>
+              <label class="service-method">
+                <input type="radio" name="serviceMethod" value="delivery" />
+                <span>
+                  <strong>Pickup & Delivery</strong>
+                  <small>Collect and deliver back (+₱80)</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="field">
+              <label for="pickupDate">Preferred Service Date *</label>
+              <input type="date" id="pickupDate" required />
+            </div>
+            <div class="field">
+              <label for="timeSlot">Preferred Time Slot</label>
+              <select id="timeSlot">
+                <option value="8:00 AM - 11:00 AM">Morning (8:00 AM - 11:00 AM)</option>
+                <option value="1:00 PM - 4:00 PM">Afternoon (1:00 PM - 4:00 PM)</option>
+                <option value="5:00 PM - 8:00 PM">Evening (5:00 PM - 8:00 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" id="addressField" hidden>
+            <label for="address">Delivery Address *</label>
+            <input type="text" id="address" placeholder="House/Unit No., Barangay, Lipa City, Batangas" />
+          </div>
+
+          <div class="two-col">
+            <div class="field">
+              <label for="serviceSelect">Laundry Service</label>
+              <select id="serviceSelect"></select>
+            </div>
+            <div class="field">
+              <label for="weightInput">Estimated Weight (kg)</label>
+              <input type="number" id="weightInput" min="1" max="100" step="0.5" value="5" required />
+              <div class="kg-chips">
+                <button type="button" class="kg-chip" data-kg="3">3 kg</button>
+                <button type="button" class="kg-chip" data-kg="5">5 kg</button>
+                <button type="button" class="kg-chip" data-kg="8">8 kg</button>
+                <button type="button" class="kg-chip" data-kg="12">12 kg</button>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="btn-add-service" id="addToCartButton">
+            Add Service to Cart
+          </button>
+
+          <div class="addons-panel">
+            <div class="addons-label">Optional Add-Ons</div>
+            <label class="check-row">
+              <input type="checkbox" id="detergentCheck" checked />
+              <span>Detergent & Fabcon Pack (+₱15.00)</span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="rushCheck" />
+              <span>Same-Day Rush Express (+₱25.00)</span>
+            </label>
+          </div>
+
+          <section class="cart-panel" aria-labelledby="cartHeading">
+            <div class="cart-heading">
+              <div>
+                <span class="section-tag">Order Summary</span>
+                <h3 id="cartHeading">Your Laundry Cart</h3>
+              </div>
+              <span class="cart-count" id="cartCount">0 services</span>
+            </div>
+            <div id="cartItems" class="cart-items">
+              <p class="cart-empty">Your cart is empty. Add a laundry service to get started.</p>
+            </div>
+            <div id="cartTotals" class="cart-totals" hidden></div>
+          </section>
+
+          <button type="submit" class="btn-submit">
+            Confirm Booking
+          </button>
+        </form>
+      </div>
+
+      <aside class="receipt-panel reveal delay-1" id="receiptPanel">
+        <div class="receipt-header">
+          <span class="receipt-pill">TIDE & FOLD</span>
+          <h3>Booking Receipt</h3>
+        </div>
+
+        <div id="emptyReceipt" class="receipt-empty">
+          <div class="empty-bubble">🧺</div>
+          <h4>Your receipt will appear here</h4>
+          <p>Add services to your cart, review the estimated total, then confirm your booking.</p>
+        </div>
+
+        <div id="receiptBody" hidden>
+          <div id="cobolStatus" class="cobol-status"></div>
+          <div id="receiptMeta" class="receipt-meta"></div>
+          <div id="receiptLines" class="receipt-lines"></div>
+
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Tide & Fold</h3>
+        <p class="footer-tagline">Fresh waves, crisp folds.</p>
+        <p class="footer-copy">
+          Professional, reliable laundry care for homes and businesses in Lipa City.
+        </p>
+      </div>
+
+      <div class="footer-info">
+        <h4>Shop & Owner Details</h4>
+        <ul>
+          <li><strong>Business Owner:</strong> Trisha De Los Santos</li>
+          <li><strong>Address:</strong> Building 123, Ground Floor, Lipa City, Batangas</li>
+          <li><strong>Contact Number:</strong> 123-456-7890</li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Connect With Us</h4>
+        <ul>
+          <li><strong>Instagram:</strong> @tide&fold</li>
+          <li><strong>Facebook:</strong> Tide & Fold</li>
+          <li><strong>Hours:</strong> Mon–Sun • 7:00 AM – 8:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Tide & Fold — Fresh waves, crisp folds. • Building 123, Ground Floor, Lipa City, Batangas</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

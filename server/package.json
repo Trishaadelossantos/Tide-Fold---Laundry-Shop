@@ -1,0 +1,12 @@
+{
+  "name": "tide-and-fold-laundry",
+  "version": "1.0.0",
+  "description": "Tide & Fold online laundry booking and billing with GnuCOBOL backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
